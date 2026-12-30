@@ -1,264 +1,283 @@
 
 
-\<div align="center">
+```markdown
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1c1917,45:431407,100:9a3412&text=Belal%20Akram&fontSize=58&fontColor=fafaf9&fontAlignY=38&desc=React.js%20Front-End%20Developer%20%7C%20Computer%20Science%20Student&descAlignY=60&descSize=17&descColor=fed7aa](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:1c1917,45:431407,100:9a3412\&text=Belal%20Akram\&fontSize=58\&fontColor=fafaf9\&fontAlignY=38\&desc=React.js%20Front-End%20Developer%20%7C%20Computer%20Science%20Student\&descAlignY=60\&descSize=17\&descColor=fed7aa)" width="100%" alt="Belal Akram profile header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:171717,50:431407,100:C2410C&text=BELAL%20AKRAM&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=REACT.JS%20FRONT-END%20DEVELOPER&descSize=17&descAlignY=60&descColor=FDBA74" width="100%" />
 
-\<a href="[https://github.com/Belal-Akram1](https://github.com/Belal-Akram1)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=FB923C&center=true&vCenter=true&width=650&lines=Building+Responsive+React+Applications;Turning+UI%2FUX+Layouts+into+Reusable+Components;React.js+%7C+JavaScript+%7C+Modern+Web+Development;DEPI+React+Front-End+Track+Graduate](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=FB923C\&center=true\&vCenter=true\&width=650\&lines=Building+Responsive+React+Applications;Turning+UI%2FUX+Layouts+into+Reusable+Components;React.js+%7C+JavaScript+%7C+Modern+Web+Development;DEPI+React+Front-End+Track+Graduate)" alt="Typing introduction" />
-\</a>
+<br/>
 
-\<br/>
+<a href="https://github.com/Belal-Akram1">
+  <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/belal-akram1">
+  <img src="https://img.shields.io/badge/LinkedIn-C2410C?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:anabesoobasel@gmail.com">
+  <img src="https://img.shields.io/badge/Email-9A3412?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<a href="[https://github.com/Belal-Akram1](https://github.com/Belal-Akram1)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Belal--Akram1-1c1917?style=for-the-badge&logo=github&logoColor=fafaf9](https://img.shields.io/badge/GitHub-Belal--Akram1-1c1917?style=for-the-badge\&logo=github\&logoColor=fafaf9)" alt="GitHub" />
-\</a>
-\<a href="[https://www.linkedin.com/in/belal-akram1](https://www.linkedin.com/in/belal-akram1)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-9a3412?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-9a3412?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-\</a>
-\<a href="mailto\:anabesoobasel\@gmail.com">
-&#x20; \<img src="[https://img.shields.io/badge/Email-Contact%20Me-fb923c?style=for-the-badge&logo=gmail&logoColor=1c1917](https://img.shields.io/badge/Email-Contact%20Me-fb923c?style=for-the-badge\&logo=gmail\&logoColor=1c1917)" alt="Email" />
-\</a>
+<br/><br/>
 
-\<br/>\<br/>
+**I build responsive, modern web interfaces with React.js.**
 
-\<img src="[https://img.shields.io/badge/React.js-Front--End%20Development-1c1917?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React.js-Front--End%20Development-1c1917?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React.js" />
-\<img src="[https://img.shields.io/badge/DEPI-Track%20Graduate-431407?style=flat-square&logo=google-scholar&logoColor=fed7aa](https://img.shields.io/badge/DEPI-Track%20Graduate-431407?style=flat-square\&logo=google-scholar\&logoColor=fed7aa)" alt="DEPI Graduate" />
-\<img src="[https://img.shields.io/badge/English-B2-fb923c?style=flat-square&logo=googletranslate&logoColor=1c1917](https://img.shields.io/badge/English-B2-fb923c?style=flat-square\&logo=googletranslate\&logoColor=1c1917)" alt="English B2" />
+*Turning ideas and UI/UX designs into clean, interactive user experiences.*
 
-\</div>
+<br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=Belal-Akram1&label=PROFILE%20VIEWS&color=C2410C&style=flat-square" />
 
-## `01` — About Me
-
-\<img align="right" width="155" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" alt="Developer working animation" />
-
-I'm **Belal Akram**, a React.js Front-End Developer and Computer Science undergraduate at **Faculty of Computers and Information, Zagazig University**.
-
-I enjoy turning ideas and UI/UX layouts into responsive, interactive web interfaces using modern front-end technologies.
-
-My main focus is building component-driven React applications, creating reusable components, managing client-side state, and integrating REST APIs.
-
-- 🎓 Computer Science Student — Zagazig University.
-- 💻 Freelance Front-End Developer.
-- 🚀 Completed the 6-month DEPI React Front-End Development Track.
-- 🧩 Interested in React applications and component-based architecture.
-- 🤝 Experienced in collaborating through Git and GitHub.
-
-\<br clear="right"/>
+</div>
 
 ---
 
-## `02` — Tech Stack & Tools
+## ABOUT ME
 
-### Front-End Development
+```text
+Name       : Belal Akram Taha Hussein
+Role       : React.js Front-End Developer
+University : Zagazig University
+Faculty    : Computers and Information
+Graduation : 2029
+DEPI       : React Front-End Track Graduate
+```
 
-\<div align="center">
+I'm a Computer Science undergraduate and React.js Front-End Developer.
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,vite,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,vite,bootstrap\&theme=dark)" alt="Front-end technologies" />
+I enjoy building responsive web applications, developing reusable React components, managing client-side state, and connecting interfaces with REST APIs.
 
-\</div>
-
-### Development Tools
-
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" alt="Development tools" />
-
-\</div>
-
-### Additional Technologies
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge\&logo=reactrouter\&logoColor=white)" alt="React Router" />
-\<img src="[https://img.shields.io/badge/Context_API-1c1917?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/Context_API-1c1917?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="Context API" />
-\<img src="[https://img.shields.io/badge/REST_APIs-431407?style=for-the-badge&logo=fastapi&logoColor=fed7aa](https://img.shields.io/badge/REST_APIs-431407?style=for-the-badge\&logo=fastapi\&logoColor=fed7aa)" alt="REST APIs" />
-\<img src="[https://img.shields.io/badge/LocalStorage-fb923c?style=for-the-badge&logo=googlechrome&logoColor=1c1917](https://img.shields.io/badge/LocalStorage-fb923c?style=for-the-badge\&logo=googlechrome\&logoColor=1c1917)" alt="LocalStorage" />
-\<img src="[https://img.shields.io/badge/SessionStorage-9a3412?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/SessionStorage-9a3412?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="SessionStorage" />
-\<img src="[https://img.shields.io/badge/Lucide_React-1c1917?style=for-the-badge&logo=lucide&logoColor=fed7aa](https://img.shields.io/badge/Lucide_React-1c1917?style=for-the-badge\&logo=lucide\&logoColor=fed7aa)" alt="Lucide React" />
-\<img src="[https://img.shields.io/badge/TheMealDB_API-431407?style=for-the-badge&logo=api&logoColor=fed7aa](https://img.shields.io/badge/TheMealDB_API-431407?style=for-the-badge\&logo=api\&logoColor=fed7aa)" alt="TheMealDB API" />
-
-\</div>
-
-### Core Concepts
-
-`Responsive Web Design` · `Component Architecture` · `Object-Oriented Programming` · `Data Structures` · `Algorithms` · `Problem Solving`
+My focus is on writing organized front-end code and transforming product requirements and UI/UX layouts into functional interfaces.
 
 ---
 
-## `03` — Featured Projects
+## TECH STACK
 
-\<div align="center">
+<div align="center">
 
-### 🍽️ ChefBook
+### Front-End
 
-**Smart Recipe Discovery & Cooking Platform**
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,bootstrap" />
 
-\<a href="[https://github.com/Belal-Akram1/ChefBook](https://github.com/Belal-Akram1/ChefBook)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-1c1917?style=for-the-badge&logo=github&logoColor=fed7aa](https://img.shields.io/badge/VIEW%20PROJECT-1c1917?style=for-the-badge\&logo=github\&logoColor=fed7aa)" alt="View ChefBook repository" />
-\</a>
+### Tools
 
-\</div>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
-**Role:** Sole Front-End Developer
+<br/><br/>
 
-A recipe discovery and cooking platform designed to help users find recipes based on the ingredients they have and organize their cooking experience.
+<img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" />
+<img src="https://img.shields.io/badge/Context%20API-171717?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/REST%20API-C2410C?style=flat-square" />
+<img src="https://img.shields.io/badge/LocalStorage-9A3412?style=flat-square" />
+<img src="https://img.shields.io/badge/SessionStorage-9A3412?style=flat-square" />
+<img src="https://img.shields.io/badge/Lucide%20React-171717?style=flat-square" />
 
-**Key Features**
+</div>
 
-- Smart Recipe Match based on available ingredients.
-- Missing-ingredient tracking.
-- Recipe discovery by name, category, and cuisine.
-- Recipe details, favorites, and personal notes.
-- Ingredient substitutions and shopping list organization.
-- Cooking Mode with step timers and progress persistence.
-- Arabic and English language support.
-- Dark Mode and responsive interface.
+**Core Concepts**
 
-**Technologies**
-
-`React.js` `Vite` `React Router` `Context API` `JavaScript` `TheMealDB API` `LocalStorage` `SessionStorage` `Lucide React`
+`Responsive Design` · `Component Architecture` · `OOP` · `Data Structures` · `Algorithms` · `Problem Solving`
 
 ---
 
-\<div align="center">
+## FEATURED PROJECTS
 
-### 🏥 MediConnect
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Healthcare Appointment & Management Platform**
+<h3 align="center">🍽️ ChefBook</h3>
 
-\<a href="[https://github.com/Belal-Akram1/MediConnect](https://github.com/Belal-Akram1/MediConnect)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-1c1917?style=for-the-badge&logo=github&logoColor=fed7aa](https://img.shields.io/badge/VIEW%20PROJECT-1c1917?style=for-the-badge\&logo=github\&logoColor=fed7aa)" alt="View MediConnect repository" />
-\</a>
+<p align="center">
+<strong>Smart Recipe Discovery & Cooking Platform</strong>
+</p>
 
-\</div>
+<p>
+A recipe platform that helps users discover meals based on available ingredients and manage their cooking experience.
+</p>
 
-**Role:** Front-End Developer
+**Highlights**
 
-A healthcare platform featuring responsive interfaces designed to connect patients with doctors and support appointment-related user flows.
+- Smart Recipe Match.
+- Missing ingredients tracking.
+- Recipe search by name and cuisine.
+- Favorites and personal notes.
+- Ingredient substitutions.
+- Shopping list.
+- Cooking Mode with timers.
+- Arabic / English support.
+- Dark Mode.
 
-**Key Contributions**
+**Stack**
 
-- Developed responsive healthcare interfaces.
-- Worked with reusable front-end components.
-- Contributed to patient-facing booking flows.
-- Built user interface screens with a focus on clear navigation.
+`React` `Vite` `Context API` `React Router` `TheMealDB API`
 
-**Technologies**
+<p align="center">
+<a href="https://github.com/Belal-Akram1/ChefBook">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-C2410C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
 
-`React.js` `JavaScript ES6+` `HTML5` `CSS3` `Bootstrap`
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🏥 MediConnect</h3>
+
+<p align="center">
+<strong>Healthcare Appointment Platform</strong>
+</p>
+
+<p>
+A healthcare platform with responsive interfaces connecting patients with doctors and supporting appointment-related user flows.
+</p>
+
+**Highlights**
+
+- Responsive healthcare interfaces.
+- Reusable front-end components.
+- Patient-facing booking flows.
+- Organized navigation and user screens.
+
+**Stack**
+
+`React` `JavaScript` `HTML5` `CSS3` `Bootstrap`
+
+<p align="center">
+<a href="https://github.com/Belal-Akram1/MediConnect">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-C2410C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">📋 SmartSurvey</h3>
+
+<p align="center">
+<strong>Survey Creation & Management Platform</strong>
+</p>
+
+<p align="center">
+Contributed to the front-end screens and navigation flows, including Home, Privacy, Navbar, Footer, Role Selection, Access Denied, and Notifications.
+</p>
+
+<p align="center">
+<strong>Stack:</strong> HTML5 · CSS3 · Bootstrap · JavaScript
+</p>
+
+<p align="center">
+<a href="https://github.com/Belal-Akram1/SmartSurvey">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-C2410C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
-\<div align="center">
+## EXPERIENCE & EDUCATION
 
-### 📋 SmartSurvey
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Survey Creation & Management Platform**
-
-\<a href="[https://github.com/Belal-Akram1/SmartSurvey](https://github.com/Belal-Akram1/SmartSurvey)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-1c1917?style=for-the-badge&logo=github&logoColor=fed7aa](https://img.shields.io/badge/VIEW%20PROJECT-1c1917?style=for-the-badge\&logo=github\&logoColor=fed7aa)" alt="View SmartSurvey repository" />
-\</a>
-
-\</div>
-
-**Role:** Front-End Developer
-
-A survey platform project where I contributed to building core front-end screens and navigation flows.
-
-**Key Contributions**
-
-- Home Page.
-- Privacy Page.
-- Navigation Bar and Footer.
-- Role Selection.
-- Access Denied Page.
-- Notifications Page.
-
-**Technologies**
-
-`HTML5` `CSS3` `Bootstrap` `JavaScript`
-
----
-
-## `04` — Experience & Education
-
-### 💼 Freelance Front-End Developer
+### 💻 Freelance Front-End Developer
 
 **2025 – Present**
 
 - Building responsive web interfaces.
 - Translating UI/UX layouts into reusable components.
-- Managing project code and collaboration using Git and GitHub.
+- Managing code using Git and GitHub.
 
-### 🚀 Digital Egypt Pioneers Initiative (DEPI)
+</td>
+<td width="50%" valign="top">
 
-**React Front-End Development Track | July 2026 – December 2026**
+### 🚀 DEPI Graduate
 
-\<kbd>COMPLETED\</kbd>
+**July 2026 – December 2026**
 
-Completed a six-month development track covering:
+React Front-End Development Track
 
-- Modern HTML5 and CSS3.
+- HTML5 & CSS3.
 - JavaScript ES6+.
-- React components and state management.
-- Application routing.
-- Collaborative development workflows.
+- React Components & State.
+- Application Routing.
+- Collaborative Workflows.
 
-### 🎓 B.Sc. in Computers & Information
+</td>
+</tr>
+</table>
 
-**Zagazig University | Expected Graduation: 2029**
+<div align="center">
 
-\<kbd>Grade A\</kbd>
+### 🎓 Zagazig University
 
----
+**B.Sc. in Computers & Information**
 
-## `05` — GitHub Statistics
+Expected Graduation: **2029**
 
-\<div align="center">
+Academic Grade: **A**
 
-\<a href="[https://github.com/Belal-Akram1](https://github.com/Belal-Akram1)">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Belal-Akram1&show_icons=true&hide_border=true&bg_color=1c1917&title_color=fb923c&icon_color=f97316&text_color=fafaf9&ring_color=fb923c](https://github-readme-stats.vercel.app/api?username=Belal-Akram1\&show_icons=true\&hide_border=true\&bg_color=1c1917\&title_color=fb923c\&icon_color=f97316\&text_color=fafaf9\&ring_color=fb923c)" alt="Belal Akram GitHub statistics" /> \</a>
-
-\<a href="[https://github.com/Belal-Akram1](https://github.com/Belal-Akram1)">   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Belal-Akram1&layout=compact&hide_border=true&bg_color=1c1917&title_color=fb923c&text_color=fafaf9](https://github-readme-stats.vercel.app/api/top-langs/?username=Belal-Akram1\&layout=compact\&hide_border=true\&bg_color=1c1917\&title_color=fb923c\&text_color=fafaf9)" alt="Most used programming languages" /> \</a>
-
-\<br/>
-
-\<img width="65%" src="[https://streak-stats.demolab.com?user=Belal-Akram1&theme=dark&hide_border=true&background=1c1917&ring=fb923c&fire=f97316&currStreakLabel=fb923c&sideLabels=fed7aa&dates=d6d3d1](https://streak-stats.demolab.com?user=Belal-Akram1\&theme=dark\&hide_border=true\&background=1c1917\&ring=fb923c\&fire=f97316\&currStreakLabel=fb923c\&sideLabels=fed7aa\&dates=d6d3d1)" alt="GitHub contribution streak" />
-
-\</div>
+</div>
 
 ---
 
-## `06` — Languages
+## GITHUB ANALYTICS
 
-\<div align="center">
+<div align="center">
 
-|   Language   |       Proficiency       |
-| :----------: | :---------------------: |
-|  🇪🇬 Arabic |          Native         |
-| 🇬🇧 English | B2 — Upper-Intermediate |
+<a href="https://github.com/Belal-Akram1">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Belal-Akram1&show_icons=true&hide_border=true&bg_color=171717&title_color=FB923C&icon_color=C2410C&text_color=E7E5E4" />
+</a>
 
-\</div>
+<a href="https://github.com/Belal-Akram1">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belal-Akram1&layout=compact&hide_border=true&bg_color=171717&title_color=FB923C&text_color=E7E5E4" />
+</a>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Belal-Akram1&theme=dark&hide_border=true&background=171717&ring=FB923C&fire=C2410C&currStreakLabel=FB923C&sideLabels=FDBA74&dates=A8A29E" />
+
+</div>
 
 ---
 
-## `07` — Let's Connect
+## LANGUAGES
 
-\<div align="center">
+<div align="center">
 
-I'm always interested in connecting with developers and collaborating on front-end projects.
+| Language | Level |
+|:---:|:---:|
+| Arabic 🇪🇬 | Native |
+| English 🇬🇧 | B2 — Upper-Intermediate |
 
-\<br/>
+</div>
 
-\<a href="[https://github.com/Belal-Akram1](https://github.com/Belal-Akram1)">   \<img src="[https://img.shields.io/badge/GitHub-1c1917?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-1c1917?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub profile" /> \</a> \<a href="[https://www.linkedin.com/in/belal-akram1](https://www.linkedin.com/in/belal-akram1)">   \<img src="[https://img.shields.io/badge/LinkedIn-9a3412?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-9a3412?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn profile" /> \</a> \<a href="mailto\:anabesoobasel\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-fb923c?style=for-the-badge&logo=gmail&logoColor=1c1917](https://img.shields.io/badge/Gmail-fb923c?style=for-the-badge\&logo=gmail\&logoColor=1c1917)" alt="Email Belal" /> \</a>
+---
 
-\<br/>\<br/>
+## LET'S CONNECT
 
-**Thanks for visiting my profile!**
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=110&color=0:9a3412,50:431407,100:1c1917&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=110\&color=0:9a3412,50:431407,100:1c1917\&section=footer)" width="100%" alt="Profile footer" />
+**Have a project idea or want to connect? Feel free to reach out.**
 
-\</div>
+<br/>
+
+<a href="https://www.linkedin.com/in/belal-akram1">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-C2410C?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:anabesoobasel@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-9A3412?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:C2410C,50:431407,100:171717&section=footer" width="100%" />
+
+</div>
+```
 
