@@ -10,29 +10,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=fb923c&center=true&vCenter=true&width=760&lines=Building+Responsive+%26+Component-Driven+Web+Apps;React.js+%7C+JavaScript+(ES6%2B)+%7C+HTML5+%7C+CSS3+%7C+Bootstrap;DEPI+React+Track+Graduate+%7C+Zagazig+University" alt="Typing SVG" />
 </a>
 
-<br/><br/>
-
-<!-- STATUS & CREDENTIALS BADGES -->
-<p>
-  <img src="https://img.shields.io/badge/Zagazig%20University-CS%20(Grade%20A)-7c2d12?style=for-the-badge&logo=academia&logoColor=fafaf9" alt="Zagazig University" />
-  <img src="https://img.shields.io/badge/DEPI-React%20Track%20Completed-44403c?style=for-the-badge&logo=react&logoColor=fdba74" alt="DEPI" />
-  <img src="https://img.shields.io/badge/English-B2%20Upper--Intermediate-9a3412?style=for-the-badge" alt="English B2" />
-  <img src="https://img.shields.io/badge/Expected%20Grad-2029-292524?style=for-the-badge" alt="Grad 2029" />
-</p>
-
-<!-- SOCIAL LINKS -->
-<p>
-  <a href="https://www.linkedin.com/in/belal-akram-690730378">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-9a3412?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Belal-Akram1">
-    <img src="https://img.shields.io/badge/GitHub-Belal--Akram1-1c1917?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:anabesoobasel@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anabesoobasel@gmail.com-78350f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
 </div>
 
 ---
@@ -59,7 +36,7 @@ I am **Belal Akram Taha Hussein**, a **React.js Front-End Developer** and Comput
 | **CS Foundations** | `Responsive Web Design` `Component Architecture` `OOP` `Data Structures` `Algorithms` `Problem Solving` |
 
 ### Skill Badges
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/React-1c1917?style=flat-square&logo=react&logoColor=fb923c" />
   <img src="https://img.shields.io/badge/Vite-292524?style=flat-square&logo=vite&logoColor=fed7aa" />
   <img src="https://img.shields.io/badge/JavaScript-44403c?style=flat-square&logo=javascript&logoColor=fbbf24" />
@@ -112,30 +89,18 @@ I am **Belal Akram Taha Hussein**, a **React.js Front-End Developer** and Comput
 
 <div align="center">
 
-  <table>
-    <tr>
-      <td align="center" width="340">
-        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2h0c2Z5eG95cG9yY2p4eG9yY2p4eG9yY2p4eG9yY2p4/l41lFw05a4pcHUoqA/giphy.gif" width="52" alt="Animated Fire" />
-        <br/>
-        <b>ACTIVE COMMIT STREAK</b>
-        <br/>
-        <img src="https://img.shields.io/badge/Consistency-On%20Fire-9a3412?style=for-the-badge&logo=githubactions&logoColor=fed7aa" />
-        <br/>
-        <sub>Shipping UI components, fixes &amp; refactors</sub>
-      </td>
-      <td align="center" width="340">
-        <img src="https://img.shields.io/badge/Focus-React.js%20%26%20UI-1c1917?style=for-the-badge&logo=react&logoColor=fb923c" />
-        <br/><br/>
-        <b>3 Core Public Repos</b> · <b>DEPI Graduate</b>
-        <br/>
-        <sub>ChefBook · MediConnect · SmartSurvey</sub>
-      </td>
-    </tr>
-  </table>
+  <!-- STREAK CARD + ANIMATED FIRE -->
+  <p>
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2h0c2Z5eG95cG9yY2p4eG9yY2p4eG9yY2p4eG9yY2p4/l41lFw05a4pcHUoqA/giphy.gif" width="38" alt="Animated Fire" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Belal-Akram1&hide_border=false&border=9a3412&background=1c1917&ring=fb923c&fire=f97316&currStreakLabel=fafaf9&sideNums=fed7aa&currStreakNum=fed7aa&dates=d6d3d1&stroke=9a3412" alt="GitHub Streak" />
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2h0c2Z5eG95cG9yY2p4eG9yY2p4eG9yY2p4eG9yY2p4/l41lFw05a4pcHUoqA/giphy.gif" width="38" alt="Animated Fire" />
+  </p>
 
   <br/>
 
-  <img src="https://ghchart.rshah.org/ea580c/Belal-Akram1" alt="Belal Akram Contribution Graph" />
+  <!-- TWO ADDITIONAL STATS CARDS -->
+  <img src="https://github-readme-stats.vercel.app/api?username=Belal-Akram1&show_icons=true&hide_border=false&border_color=9a3412&bg_color=1c1917&title_color=fb923c&icon_color=f97316&text_color=fafaf9&number_color=fed7aa" alt="Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belal-Akram1&layout=compact&hide_border=false&border_color=9a3412&bg_color=1c1917&title_color=fb923c&text_color=fafaf9&langs_count=6" alt="Languages" />
 
 </div>
 
