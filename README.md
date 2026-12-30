@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋 I'm Belal Akram
 
-<!--
-**Belal-Akram1/Belal-Akram1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**React.js Front-End Developer | Computer Science Student**  
+🎓 Faculty of Computers and Information — Zagazig University  
+💻 Focused on building responsive, component-based web interfaces with React.js.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 💼 React.js Front-End Developer (DEPI React Track — Completed Dec 2026)
+- 🎯 Specialized in React.js, JavaScript (ES6+), HTML5, CSS3, and Bootstrap
+- 🌱 Building clean UI architecture, routing, state management, and API integrations
+- 📚 Always learning and improving front-end engineering practices
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+**Frontend**
+- React.js, Vite, React Router, Context API
+- JavaScript (ES6+), TypeScript, HTML5, CSS3, Bootstrap, Lucide React
+
+**Tools & Storage**
+- Git, GitHub, VS Code
+- REST API Integration, LocalStorage, SessionStorage
+
+## 📌 Featured Projects
+- 🍳 **ChefBook** — Smart recipe discovery & cooking platform with ingredient matching, Cook Mode timer, EN/AR support, and Dark Mode.  
+  `React.js · Vite · React Router · Context API · TheMealDB API`
+- 🏥 **MediConnect** — Front-end healthcare appointment interfaces and booking flows.  
+  `React.js · JavaScript · HTML5 · CSS3 · Bootstrap`
+- 📋 **SmartSurvey** — Front-end screens and navigation flows for a survey management platform.  
+  `HTML5 · CSS3 · Bootstrap · JavaScript`
+
+## 🤝 Connect With Me
+- 📧 Email: anabesoobasel@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/belal-akram-690730378
