@@ -111,10 +111,32 @@ I am **Belal Akram Taha Hussein**, a **React.js Front-End Developer** and Comput
 ## 📈 GitHub Analytics & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Belal-Akram1&show_icons=true&hide_border=false&border_color=9a3412&bg_color=1c1917&title_color=fb923c&icon_color=f59e0b&text_color=fafaf9&number_color=fed7aa" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Belal-Akram1&hide_border=false&border=9a3412&background=1c1917&ring=fb923c&fire=f59e0b&currStreakLabel=fafaf9&sideNums=fed7aa&currStreakNum=fed7aa&dates=d6d3d1" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belal-Akram1&layout=compact&hide_border=false&border_color=9a3412&bg_color=1c1917&title_color=fb923c&text_color=fafaf9" />
+
+  <table>
+    <tr>
+      <td align="center" width="340">
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2h0c2Z5eG95cG9yY2p4eG9yY2p4eG9yY2p4eG9yY2p4/l41lFw05a4pcHUoqA/giphy.gif" width="52" alt="Animated Fire" />
+        <br/>
+        <b>ACTIVE COMMIT STREAK</b>
+        <br/>
+        <img src="https://img.shields.io/badge/Consistency-On%20Fire-9a3412?style=for-the-badge&logo=githubactions&logoColor=fed7aa" />
+        <br/>
+        <sub>Shipping UI components, fixes &amp; refactors</sub>
+      </td>
+      <td align="center" width="340">
+        <img src="https://img.shields.io/badge/Focus-React.js%20%26%20UI-1c1917?style=for-the-badge&logo=react&logoColor=fb923c" />
+        <br/><br/>
+        <b>3 Core Public Repos</b> · <b>DEPI Graduate</b>
+        <br/>
+        <sub>ChefBook · MediConnect · SmartSurvey</sub>
+      </td>
+    </tr>
+  </table>
+
+  <br/>
+
+  <img src="https://ghchart.rshah.org/ea580c/Belal-Akram1" alt="Belal Akram Contribution Graph" />
+
 </div>
 
 ---
