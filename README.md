@@ -89,18 +89,9 @@ I am **Belal Akram Taha Hussein**, a **React.js Front-End Developer** and Comput
 
 <div align="center">
 
-  <!-- STREAK CARD + ANIMATED FIRE -->
-  <p>
-    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2h0c2Z5eG95cG9yY2p4eG9yY2p4eG9yY2p4eG9yY2p4/l41lFw05a4pcHUoqA/giphy.gif" width="38" alt="Animated Fire" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Belal-Akram1&hide_border=false&border=9a3412&background=1c1917&ring=fb923c&fire=f97316&currStreakLabel=fafaf9&sideNums=fed7aa&currStreakNum=fed7aa&dates=d6d3d1&stroke=9a3412" alt="GitHub Streak" />
-    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2h0c2Z5eG95cG9yY2p4eG9yY2p4eG9yY2p4eG9yY2p4/l41lFw05a4pcHUoqA/giphy.gif" width="38" alt="Animated Fire" />
-  </p>
-
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2h0c2Z5eG95cG9yY2p4eG9yY2p4eG9yY2p4eG9yY2p4/l41lFw05a4pcHUoqA/giphy.gif" width="54" alt="Animated Fire" />
   <br/>
-
-  <!-- TWO ADDITIONAL STATS CARDS -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Belal-Akram1&show_icons=true&hide_border=false&border_color=9a3412&bg_color=1c1917&title_color=fb923c&icon_color=f97316&text_color=fafaf9&number_color=fed7aa" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belal-Akram1&layout=compact&hide_border=false&border_color=9a3412&bg_color=1c1917&title_color=fb923c&text_color=fafaf9&langs_count=6" alt="Languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Belal-Akram1&hide_border=false&border=9a3412&background=1c1917&ring=fb923c&fire=f97316&currStreakLabel=fafaf9&sideNums=fed7aa&currStreakNum=fed7aa&dates=d6d3d1&stroke=9a3412" alt="GitHub Streak" />
 
 </div>
 
