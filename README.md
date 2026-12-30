@@ -1,35 +1,35 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f766e,50:115e59,100:134e4a&text=Belal%20Akram&fontAlign=50&fontAlignY=38&fontSize=44&fontColor=f8fafc&desc=React.js%20Front-End%20Developer%20%7C%20Computer%20Science%20Student&descAlign=50&descAlignY=62&descSize=17&descColor=fef3c7" alt="Belal Akram Banner" />
+<!-- HERO BANNER (CHARCOAL & TERRACOTTA) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1c1917,50:431407,100:9a3412&text=Belal%20Akram&fontAlign=50&fontAlignY=38&fontSize=44&fontColor=fafaf9&desc=React.js%20Front-End%20Developer%20%7C%20Computer%20Science%20Student&descAlign=50&descAlignY=62&descSize=17&descColor=fed7aa" alt="Belal Akram Banner" />
 
 <br/>
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/Belal-Akram1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=14B8A6&center=true&vCenter=true&width=760&lines=Building+Responsive+%26+Component-Driven+Web+Apps;React.js+%7C+JavaScript+(ES6%2B)+%7C+HTML5+%7C+CSS3+%7C+Bootstrap;DEPI+React+Track+Graduate+%7C+Zagazig+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=fb923c&center=true&vCenter=true&width=760&lines=Building+Responsive+%26+Component-Driven+Web+Apps;React.js+%7C+JavaScript+(ES6%2B)+%7C+HTML5+%7C+CSS3+%7C+Bootstrap;DEPI+React+Track+Graduate+%7C+Zagazig+University" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
 <!-- STATUS & CREDENTIALS BADGES -->
 <p>
-  <img src="https://img.shields.io/badge/Zagazig%20University-CS%20(Grade%20A)-0f766e?style=for-the-badge&logo=academia&logoColor=white" alt="Zagazig University" />
-  <img src="https://img.shields.io/badge/DEPI-React%20Track%20Completed-115e59?style=for-the-badge&logo=react&logoColor=5eead4" alt="DEPI" />
-  <img src="https://img.shields.io/badge/English-B2%20Upper--Intermediate-b45309?style=for-the-badge" alt="English B2" />
-  <img src="https://img.shields.io/badge/Expected%20Grad-2029-1e293b?style=for-the-badge" alt="Grad 2029" />
+  <img src="https://img.shields.io/badge/Zagazig%20University-CS%20(Grade%20A)-7c2d12?style=for-the-badge&logo=academia&logoColor=fafaf9" alt="Zagazig University" />
+  <img src="https://img.shields.io/badge/DEPI-React%20Track%20Completed-44403c?style=for-the-badge&logo=react&logoColor=fdba74" alt="DEPI" />
+  <img src="https://img.shields.io/badge/English-B2%20Upper--Intermediate-9a3412?style=for-the-badge" alt="English B2" />
+  <img src="https://img.shields.io/badge/Expected%20Grad-2029-292524?style=for-the-badge" alt="Grad 2029" />
 </p>
 
 <!-- SOCIAL LINKS -->
 <p>
   <a href="https://www.linkedin.com/in/belal-akram-690730378">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0f766e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-9a3412?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Belal-Akram1">
-    <img src="https://img.shields.io/badge/GitHub-Belal--Akram1-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Belal--Akram1-1c1917?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:anabesoobasel@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anabesoobasel@gmail.com-b45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-anabesoobasel@gmail.com-78350f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -60,14 +60,14 @@ I am **Belal Akram Taha Hussein**, a **React.js Front-End Developer** and Comput
 
 ### Skill Badges
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFD62E" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=fff" />
+  <img src="https://img.shields.io/badge/React-1c1917?style=flat-square&logo=react&logoColor=fb923c" />
+  <img src="https://img.shields.io/badge/Vite-292524?style=flat-square&logo=vite&logoColor=fed7aa" />
+  <img src="https://img.shields.io/badge/JavaScript-44403c?style=flat-square&logo=javascript&logoColor=fbbf24" />
+  <img src="https://img.shields.io/badge/HTML5-7c2d12?style=flat-square&logo=html5&logoColor=fafaf9" />
+  <img src="https://img.shields.io/badge/CSS3-431407?style=flat-square&logo=css3&logoColor=fdba74" />
+  <img src="https://img.shields.io/badge/Bootstrap-57534e?style=flat-square&logo=bootstrap&logoColor=fafaf9" />
+  <img src="https://img.shields.io/badge/Git-9a3412?style=flat-square&logo=git&logoColor=fafaf9" />
+  <img src="https://img.shields.io/badge/GitHub-1c1917?style=flat-square&logo=github&logoColor=fafaf9" />
 </p>
 
 ---
@@ -111,10 +111,10 @@ I am **Belal Akram Taha Hussein**, a **React.js Front-End Developer** and Comput
 ## 📈 GitHub Analytics & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Belal-Akram1&show_icons=true&hide_border=true&bg_color=0f172a&title_color=2dd4bf&icon_color=f59e0b&text_color=e2e8f0" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Belal-Akram1&hide_border=true&background=0f172a&ring=2dd4bf&fire=f59e0b&currStreakLabel=e2e8f0" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Belal-Akram1&show_icons=true&hide_border=false&border_color=9a3412&bg_color=1c1917&title_color=fb923c&icon_color=f59e0b&text_color=fafaf9&number_color=fed7aa" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Belal-Akram1&hide_border=false&border=9a3412&background=1c1917&ring=fb923c&fire=f59e0b&currStreakLabel=fafaf9&sideNums=fed7aa&currStreakNum=fed7aa&dates=d6d3d1" />
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belal-Akram1&layout=compact&hide_border=true&bg_color=0f172a&title_color=2dd4bf&text_color=e2e8f0" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belal-Akram1&layout=compact&hide_border=false&border_color=9a3412&bg_color=1c1917&title_color=fb923c&text_color=fafaf9" />
 </div>
 
 ---
@@ -126,5 +126,5 @@ I am **Belal Akram Taha Hussein**, a **React.js Front-End Developer** and Comput
 - **Email:** [anabesoobasel@gmail.com](mailto:anabesoobasel@gmail.com)
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:134e4a,50:115e59,100:0f766e" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:9a3412,50:431407,100:1c1917" alt="Footer" />
 </div>
